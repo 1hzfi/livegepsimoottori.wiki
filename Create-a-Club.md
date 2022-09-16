@@ -18,4 +18,4 @@
 
     **Description**: A piece of text formatted in markdown about your club. It is displayed on your club's events page.
 
-4. Click "Save" button
+4. Click the "Save" button
