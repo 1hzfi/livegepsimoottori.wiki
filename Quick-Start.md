@@ -1,7 +1,10 @@
 # Quick Start
 ## Register
 To create events one need to be registered.
-For this head to https://www.routechoices.com/signup Complete the form, if everything is correct after submitting the form we will send you a email address confirmation email in which you will need to follow a link then confirm your wish to register.
+For this head to https://www.routechoices.com/signup
+
+Complete the form, if everything is correct after submitting the form we will send you a email address confirmation email in which you will need to follow a link then confirm your wish to register.
+
 After this login at https://www.routechoices.com/login with the credentials you provided at the registration step.
 
 ## Dashboard
