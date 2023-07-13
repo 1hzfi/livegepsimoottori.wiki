@@ -1,3 +1,3 @@
-Welcome to the routechoices-server wiki!
+Welcome to the Routechoices wiki!
 
 [[Quick Start]]
